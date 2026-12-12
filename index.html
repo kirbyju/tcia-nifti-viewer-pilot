@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCIA NIfTI viewer pilot</title>
+<link rel="stylesheet" href="viewer.css">
+<link rel="stylesheet" href="pilot.css">
+</head>
+<body>
+<header><img src="tcia-logo.svg" alt="The Cancer Imaging Archive"><span>NIfTI viewer pilot</span></header>
+<main>
+  <aside>
+    <h1 id="study">BCBM-RadioGenomics</h1>
+    <p>T1 post-contrast MRI</p>
+    <fieldset id="render-controls" disabled>
+      <legend>Volume rendering</legend>
+      <label><input id="show-mri" type="checkbox" checked> Show MRI in 3D</label>
+      <label for="opacity">MRI opacity <output id="opacity-value" for="opacity">16%</output></label>
+      <input id="opacity" type="range" min="0" max="100" value="16">
+    </fieldset>
+    <fieldset id="mask-controls" disabled><legend>Masks</legend></fieldset>
+    <p class="hint">Scroll to change slices. Drag in 3D to rotate.</p>
+    <p role="status" id="status">Starting viewer…</p>
+    <a id="citation" href="https://doi.org/10.7937/rrse-w278">Cite this dataset</a>
+    <span id="license">CC BY 4.0</span>
+  </aside>
+  <section id="views" aria-label="MRI slice and 3D views"></section>
+</main>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

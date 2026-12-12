@@ -1,0 +1,64 @@
+{
+  "studyId": "BCBM-RadioGenomics-0-0",
+  "participantId": "BCBM-RadioGenomics-0",
+  "dataset": "BCBM-RadioGenomics",
+  "doi": "10.7937/rrse-w278",
+  "license": "CC BY 4.0",
+  "downloadId": 50097,
+  "image": {
+    "name": "BCBM-RadioGenomics-0-0_image_ss_n4.nii.gz",
+    "url": "https://s3.us-west-2.amazonaws.com/tcia-public/data/bcbm-radiogenomics-da-rad/BCBM-RadioGenomics-0-0/BCBM-RadioGenomics-0-0_image_ss_n4.nii.gz"
+  },
+  "masks": [
+    {
+      "name": "BCBM-RadioGenomics-0-0_mask_L-frontal-tumor.nii.gz",
+      "url": "https://s3.us-west-2.amazonaws.com/tcia-public/data/bcbm-radiogenomics-da-rad/BCBM-RadioGenomics-0-0/BCBM-RadioGenomics-0-0_mask_L-frontal-tumor.nii.gz",
+      "label": "L-frontal-tumor",
+      "color": [
+        1,
+        0.34,
+        0.45
+      ]
+    },
+    {
+      "name": "BCBM-RadioGenomics-0-0_mask_R-lat-cerebellar-tumor.nii.gz",
+      "url": "https://s3.us-west-2.amazonaws.com/tcia-public/data/bcbm-radiogenomics-da-rad/BCBM-RadioGenomics-0-0/BCBM-RadioGenomics-0-0_mask_R-lat-cerebellar-tumor.nii.gz",
+      "label": "R-lat-cerebellar-tumor",
+      "color": [
+        0.36,
+        0.78,
+        1
+      ]
+    },
+    {
+      "name": "BCBM-RadioGenomics-0-0_mask_R-sup-cerebellar-tumor.nii.gz",
+      "url": "https://s3.us-west-2.amazonaws.com/tcia-public/data/bcbm-radiogenomics-da-rad/BCBM-RadioGenomics-0-0/BCBM-RadioGenomics-0-0_mask_R-sup-cerebellar-tumor.nii.gz",
+      "label": "R-sup-cerebellar-tumor",
+      "color": [
+        0.32,
+        0.95,
+        0.33
+      ]
+    },
+    {
+      "name": "BCBM-RadioGenomics-0-0_mask_R-sylvian-tumor.nii.gz",
+      "url": "https://s3.us-west-2.amazonaws.com/tcia-public/data/bcbm-radiogenomics-da-rad/BCBM-RadioGenomics-0-0/BCBM-RadioGenomics-0-0_mask_R-sylvian-tumor.nii.gz",
+      "label": "R-sylvian-tumor",
+      "color": [
+        0.99,
+        0.72,
+        0.21
+      ]
+    },
+    {
+      "name": "BCBM-RadioGenomics-0-0_mask_bst.nii.gz",
+      "url": "https://s3.us-west-2.amazonaws.com/tcia-public/data/bcbm-radiogenomics-da-rad/BCBM-RadioGenomics-0-0/BCBM-RadioGenomics-0-0_mask_bst.nii.gz",
+      "label": "bst",
+      "color": [
+        0.68,
+        0.43,
+        0.91
+      ]
+    }
+  ]
+}

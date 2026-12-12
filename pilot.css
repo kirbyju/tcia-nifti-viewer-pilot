@@ -1,0 +1,23 @@
+:root { color-scheme: dark; accent-color: #5bc6ff; }
+body { margin: 0; background: #151921; color: #e9e9e9; font: 15px/1.45 system-ui, sans-serif; }
+header { min-height: 62px; display: flex; align-items: center; gap: 20px; padding: 6px 18px; background: #042b5b; }
+header img { width: 152px; height: auto; }
+header span { font-weight: 650; }
+main { display: grid; grid-template-columns: minmax(215px, 270px) minmax(0, 1fr); height: calc(100dvh - 74px); }
+aside { padding: 16px; overflow: auto; }
+h1 { font-size: 18px; margin: 0 0 4px; overflow-wrap: anywhere; }
+p { margin: 0 0 14px; }
+fieldset { margin: 0 0 14px; padding: 8px 10px; border: 1px solid #626e80; border-radius: 5px; }
+legend { padding: 0 4px; font-weight: 650; }
+label { display: flex; align-items: center; gap: 7px; overflow-wrap: anywhere; }
+fieldset label + label { margin-top: 7px; }
+#opacity { width: 100%; margin: 0; }
+#opacity-value { margin-left: auto; }
+#views { position: relative; min-height: 360px; overflow: hidden; }
+.hint, #status, #license { color: #c0cbd9; font-size: 13px; }
+a { color: #5bc6ff; }
+#license { display: block; }
+@media (max-width: 600px) {
+  main { grid-template-columns: 1fr; height: auto; }
+  #views { height: 68vh; }
+}
